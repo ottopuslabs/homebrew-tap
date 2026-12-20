@@ -1,8 +1,8 @@
 # Homebrew cask template. The release workflow fills in {{…}} and attaches the result to the
 # GitHub Release; the tap (<owner>/homebrew-tap) picks it up from there.
 cask "otto@beta" do
-  version "0.3.1"
-  sha256 "b08e08e3c543aeea80e80a1296fdbcc1da2ec4f2a27ed681980a2924bacc9d99"
+  version "0.3.2"
+  sha256 "54a9f74521e1e37fce4aa739e9b840fb54767d659b5315fa541e613c6ac09619"
 
   url "https://github.com/ottopuslabs/otto-gui/releases/download/v#{version}/Otto-#{version}.dmg"
   name "Otto"
